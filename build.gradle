@@ -18,6 +18,7 @@ android {
         main {
             manifest.srcFile 'AndroidManifest.xml'
             java.srcDirs = ['.']
+exclude 'src/main/assets/**'
 
             assets {
                 srcDirs = ['src/main/assets']
