@@ -1,3 +1,4 @@
+
 plugins {
     id 'com.android.application' version '8.7.3'
 }
@@ -17,8 +18,22 @@ android {
     sourceSets {
         main {
             manifest.srcFile 'AndroidManifest.xml'
-            java.srcDirs = ['src/main/java']
-            assets.srcDirs = ['src/main/assets']
+            java.srcDirs = ['.']
+
+            // مكان ملفات أيقونة التطبيق
+            res.srcDirs = ['res']
+
+            assets {
+                srcDirs = ['.']
+                exclude '**/*.java'
+                exclude '**/*.gradle'
+                exclude 'README*'
+                exclude 'AndroidManifest.xml'
+                exclude '.github/**'
+                exclude 'build/**'
+                exclude '.git/**'
+                exclude 'res/**'
+            }
         }
     }
 }
