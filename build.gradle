@@ -23,7 +23,7 @@ android {
 
             res.srcDirs = ['res']
 
-            assets.srcDirs = ['assets']
+            assets.srcDirs = ['src/main/assets']
         }
     }
 }
