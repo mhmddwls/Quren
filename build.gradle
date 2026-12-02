@@ -18,22 +18,12 @@ android {
     sourceSets {
         main {
             manifest.srcFile 'AndroidManifest.xml'
+
             java.srcDirs = ['.']
 
-            // مكان ملفات أيقونة التطبيق
             res.srcDirs = ['res']
 
-            assets {
-                srcDirs = ['.']
-                exclude '**/*.java'
-                exclude '**/*.gradle'
-                exclude 'README*'
-                exclude 'AndroidManifest.xml'
-                exclude '.github/**'
-                exclude 'build/**'
-                exclude '.git/**'
-                exclude 'res/**'
-            }
+            assets.srcDirs = ['assets']
         }
     }
 }
