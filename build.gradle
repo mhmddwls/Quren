@@ -15,19 +15,12 @@ android {
     }
 
     sourceSets {
-        main {
-            manifest.srcFile 'AndroidManifest.xml'
-            java.srcDirs = ['.']
-            assets {
-                srcDirs = ['.']
-                exclude '**/*.java'
-                exclude '**/*.gradle'
-                exclude 'README*'
-                exclude 'AndroidManifest.xml'
-                exclude '.github/**'
-                exclude 'build/**'
-                exclude '.git/**'
-            }
+    main {
+        manifest.srcFile 'AndroidManifest.xml'
+        java.srcDirs = ['.']
+
+        assets {
+            srcDirs = ['src/main/assets']
         }
     }
 }
