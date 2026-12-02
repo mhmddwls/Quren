@@ -1,0 +1,20 @@
+{
+  "name": "مصحفي - القرآن الكريم",
+  "short_name": "مصحفي",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f0e7",
+  "theme_color": "#123b32",
+  "description": "مصحف القرآن الكريم المصور - 604 صفحة",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
