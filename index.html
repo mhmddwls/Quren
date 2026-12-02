@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#123b32">
+  <meta name="description" content="مصحف القرآن الكريم المصور - 604 صفحة بالرسم العثماني مع ألوان التجويد">
+  <title>مصحفي | القرآن الكريم</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">۞</span><div><strong>مُصحفي</strong><small>القرآن الكريم</small></div></div>
+    <button id="themeBtn" class="icon-btn" aria-label="تغيير المظهر" title="الوضع الليلي">☾</button>
+  </header>
+
+  <main>
+    <section class="welcome panel">
+      <div class="welcome-copy">
+        <span class="eyebrow">مصحف المدينة · رواية حفص</span>
+        <h1>وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا</h1>
+        <p>اقرأ صفحات المصحف الملون، واحفظ موضعك، وانتقل إلى السورة أو الجزء الذي تريده.</p>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-head"><span>آخر موضع قراءة</span><b id="resumeLabel">صفحة 1 من 604</b></div>
+        <div class="progress-track"><span id="progressBar"></span></div>
+        <button id="resumeBtn" class="primary-btn">متابعة القراءة <span>←</span></button>
+      </div>
+    </section>
+
+    <section class="tools panel">
+      <div class="section-title"><div><span class="eyebrow">الوصول السريع</span><h2>افتح المصحف</h2></div><span class="ornament">۞</span></div>
+      <div class="quick-grid">
+        <label class="field"><span>اختر السورة</span><select id="surahSelect"></select></label>
+        <label class="field"><span>رقم الصفحة (1–604)</span><div class="inline-field"><input id="pageInput" type="number" min="1" max="604" value="1"><button id="goPageBtn" class="small-btn">اذهب</button></div></label>
+        <label class="field"><span>اختر الجزء</span><select id="juzSelect"></select></label>
+      </div>
+    </section>
+
+    <section class="reader panel" id="reader">
+      <div class="reader-head">
+        <div><span class="eyebrow">صفحات المصحف</span><h2 id="pageHeading">سورة الفاتحة</h2></div>
+        <div class="page-counter"><span id="pageCurrent">1</span><i>/</i>604</div>
+      </div>
+      <div class="page-stage" id="pageStage">
+        <div class="loader" id="loader">جارٍ تحميل الصفحة…</div>
+        <img id="mushafPage" alt="صفحة المصحف الشريف رقم 1" draggable="false">
+      </div>
+      <div class="reader-actions">
+        <button id="prevBtn" class="secondary-btn">→ السابقة</button>
+        <button id="bookmarkBtn" class="secondary-btn">☆ حفظ العلامة</button>
+        <button id="nextBtn" class="primary-btn">التالية ←</button>
+      </div>
+      <div class="reader-foot">
+        <span id="imageStatus">الصفحة تُحمّل عند فتحها</span>
+        <div class="zoom-controls"><button id="zoomOut" aria-label="تصغير">−</button><span>تكبير</span><button id="zoomIn" aria-label="تكبير">+</button></div>
+      </div>
+    </section>
+
+    <section class="extras">
+      <article class="panel extra-card">
+        <div class="extra-icon">☆</div><div><h3>علاماتك المحفوظة</h3><p>احفظ الصفحات التي تريد الرجوع إليها.</p></div>
+        <button id="showBookmarks" class="text-btn">عرض العلامات</button>
+      </article>
+      <article class="panel extra-card">
+        <div class="extra-icon">⇩</div><div><h3>القراءة دون إنترنت</h3><p>يمكن تخزين الصفحات التي تفتحها، أو طلب تخزين المصحف كاملًا.</p></div>
+        <button id="downloadAllBtn" class="text-btn">تخزين 604 صفحة</button>
+      </article>
+    </section>
+
+    <section class="panel bookmarks-panel" id="bookmarksPanel" hidden>
+      <div class="section-title"><h2>علاماتي المحفوظة</h2><button id="closeBookmarks" class="icon-btn">×</button></div>
+      <div id="bookmarkList" class="bookmark-list"></div>
+    </section>
+    <p class="notice">تنبيه: صور الصفحات تُحمّل من مصدر خارجي موضح في ملف README. يلزم اتصال بالإنترنت أول مرة، ويمكن تخزين الصفحات التي تحتاجها للقراءة دون اتصال.</p>
+  </main>
+
+  <footer>اللهم اجعل القرآن ربيع قلوبنا ونور صدورنا</footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
